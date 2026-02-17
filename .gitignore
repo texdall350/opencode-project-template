@@ -1,0 +1,53 @@
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Python build / packaging
+build/
+dist/
+
+# Node / web
+node_modules/
+dist/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+.coverage
+htmlcov/
+coverage/
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+
+# AI/agent ephemeral artifacts (keep plans and docs tracked)
+.sisyphus/evidence/
